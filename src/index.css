@@ -1,5 +1,4 @@
 @tailwind base;@tailwind components;@tailwind utilities;
-*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 html,body,#root{background:#0C0C0C}
 html{scroll-behavior:smooth;scroll-padding-top:16px}
 body{font-family:'Kanit',sans-serif;color:#E9E6DF;-webkit-font-smoothing:antialiased}

@@ -24,26 +24,28 @@ function ReelPhone() {
 
 export function Hero() {
   return (
-    <section id="top" className="relative flex h-svh min-h-[640px] flex-col" style={{ overflowX: 'clip' }}>
+    <section id="top" className="relative flex h-svh min-h-[640px] flex-col px-5 sm:px-8 md:px-10" style={{ overflowX: 'clip' }}>
       <FadeIn y={-20}>
-        <nav className="flex justify-between px-6 pt-6 text-sm font-medium uppercase tracking-wider text-bone md:px-10 md:pt-8 md:text-lg lg:text-[1.4rem]">
+        <nav className="mx-auto flex w-full max-w-6xl justify-between pt-6 text-sm font-medium uppercase tracking-wider text-bone md:pt-8 md:text-lg lg:text-[1.25rem]">
           {NAV.map(([l, h]) => <a key={h} href={h} className="transition-opacity duration-200 hover:opacity-70">{l}</a>)}
         </nav>
       </FadeIn>
-      <div className="mt-6 w-full overflow-hidden sm:mt-4 md:mt-2">
+      <div className="mt-4 w-full overflow-hidden sm:mt-2">
         <FadeIn delay={0.15} y={40}>
-          <h1 className="hero-heading w-full whitespace-nowrap text-center font-black uppercase leading-none tracking-tight" style={{ fontSize: 'min(27vw,33svh)' }}>
+          <h1 className="hero-heading w-full whitespace-nowrap text-center font-black uppercase leading-none tracking-tight" style={{ fontSize: 'min(24vw,28svh)' }}>
             Anise<span style={{ WebkitTextFillColor: '#FF4D00' }}>.</span>
           </h1>
         </FadeIn>
       </div>
-      <div className="absolute left-1/2 top-[50%] z-10 w-[170px] -translate-x-1/2 -translate-y-1/2 sm:bottom-24 sm:top-auto lg:bottom-0 sm:w-[230px] sm:translate-y-0 md:w-[280px] lg:w-[330px]">
-        <FadeIn delay={0.6} y={30}><Magnet padding={150} strength={3}><ReelPhone /></Magnet></FadeIn>
+      <div className="pointer-events-none absolute inset-x-0 bottom-[168px] z-10 flex justify-center sm:bottom-24 lg:bottom-8">
+        <div className="pointer-events-auto w-[min(42vw,23svh)] sm:w-[min(28vw,29svh)] lg:w-[min(21vw,33svh)]">
+          <FadeIn delay={0.6} y={30}><Magnet padding={150} strength={3}><ReelPhone /></Magnet></FadeIn>
+        </div>
       </div>
-      <div className="relative z-20 mt-auto flex items-end justify-between gap-4 px-6 pb-7 sm:pb-8 md:px-10 md:pb-10">
-        <FadeIn delay={0.35} y={20} className="max-w-[150px] sm:max-w-[200px] md:max-w-[200px] lg:max-w-[290px]">
-          <p className="mb-2 text-[10px] font-medium uppercase tracking-widest text-brand sm:text-xs">For doctors who create medical content</p>
-          <p className="font-light uppercase leading-snug tracking-wide text-bone" style={{ fontSize: 'clamp(0.75rem,1.4vw,1.5rem)' }}>Your content gets the attention. Let your website take it further.</p>
+      <div className="relative z-20 mx-auto mt-auto flex w-full max-w-6xl flex-col items-start gap-4 pb-6 sm:flex-row sm:items-end sm:justify-between sm:pb-8 md:pb-10">
+        <FadeIn delay={0.35} y={20} className="max-w-[260px] sm:max-w-[240px] md:max-w-[280px] lg:max-w-[320px]">
+          <p className="mb-1.5 text-[10px] font-medium uppercase tracking-widest text-brand sm:mb-2 sm:text-xs">For doctors who create medical content</p>
+          <p className="font-light uppercase leading-snug tracking-wide text-bone" style={{ fontSize: 'clamp(0.8rem,1.35vw,1.35rem)' }}>Your content gets the attention. Let your website take it further.</p>
         </FadeIn>
         <FadeIn delay={0.5} y={20}><ContactButton label="Build My Website" /></FadeIn>
       </div>
@@ -85,14 +87,14 @@ export function Marquee() {
 
 /* ---------- About ---------- */
 const CORNERS: [string, string, string, string, number, number][] = [
-  ['Reel', 'Viewers find you', 'left-[1%] top-[3%] sm:left-[2%] md:left-[4%] sm:top-[4%]', 'w-[118px] sm:w-[160px] md:w-[210px]', 0.1, -80],
-  ['Consultation', 'They request a video call', 'bottom-[4%] left-[3%] sm:bottom-[8%] sm:left-[6%] md:left-[10%]', 'w-[118px] sm:w-[160px] md:w-[210px]', 0.25, -80],
-  ['Website', 'They get to know you', 'right-[1%] top-[3%] sm:right-[2%] md:right-[4%] sm:top-[4%]', 'w-[118px] sm:w-[160px] md:w-[210px]', 0.15, 80],
-  ['Dashboard', 'You see every enquiry', 'bottom-[4%] right-[3%] sm:bottom-[8%] sm:right-[6%] md:right-[10%]', 'w-[118px] sm:w-[160px] md:w-[210px]', 0.3, 80],
+  ['Reel', 'Viewers find you', 'left-[3%] top-[3%] sm:left-[4%] sm:top-[5%]', 'w-[124px] sm:w-[170px] md:w-[210px]', 0.1, -60],
+  ['Consultation', 'They request a video call', 'bottom-[4%] left-[3%] sm:bottom-[6%] sm:left-[6%] md:left-[8%]', 'w-[124px] sm:w-[170px] md:w-[210px]', 0.25, -60],
+  ['Website', 'They get to know you', 'right-[3%] top-[3%] sm:right-[4%] sm:top-[5%]', 'w-[124px] sm:w-[170px] md:w-[210px]', 0.15, 60],
+  ['Dashboard', 'You see every enquiry', 'bottom-[4%] right-[3%] sm:bottom-[6%] sm:right-[6%] md:right-[8%]', 'w-[124px] sm:w-[170px] md:w-[210px]', 0.3, 60],
 ]
 export function About() {
   return (
-    <section id="why" className="relative flex min-h-screen flex-col items-center justify-center px-5 pb-52 pt-44 sm:px-8 sm:py-20 md:px-10">
+    <section id="why" className="relative mx-auto flex min-h-screen max-w-7xl flex-col items-center justify-center px-5 pb-48 pt-44 sm:px-8 sm:py-36 md:px-10 md:py-40">
       {CORNERS.map(([t, s, pos, w, d, x]) => (
         <div key={t} className={`absolute ${pos}`}>
           <FadeIn delay={d} x={x} y={0} duration={0.9}>
@@ -130,11 +132,11 @@ export function Services() {
   return (
     <section id="build" className={`bg-paper px-5 pb-28 pt-20 text-ink sm:px-8 sm:pt-24 md:px-10 md:pt-32 ${RADIUS}`}>
       <FadeIn><h2 className="mb-16 text-center font-black uppercase leading-none tracking-tight sm:mb-20 md:mb-28" style={BIG}>What we build</h2></FadeIn>
-      <div className="mx-auto max-w-5xl">
+      <div className="mx-auto max-w-6xl">
         {SERVICES.map(([t, d], i) => (
           <FadeIn key={t} delay={i * 0.1}>
             <div className="flex items-start gap-5 py-8 sm:gap-10 sm:py-10 md:py-12" style={{ borderTop: '1px solid rgba(12,12,12,0.15)', borderBottom: i === SERVICES.length - 1 ? '1px solid rgba(12,12,12,0.15)' : undefined }}>
-              <span className="font-black leading-[0.9]" style={{ fontSize: 'clamp(3rem,10vw,140px)' }}>{String(i + 1).padStart(2, '0')}</span>
+              <span className="w-[2.1ch] shrink-0 font-black tabular-nums leading-[0.9]" style={{ fontSize: 'clamp(3rem,10vw,140px)' }}>{String(i + 1).padStart(2, '0')}</span>
               <div className="pt-1 sm:pt-3">
                 <h3 className="font-medium uppercase" style={{ fontSize: 'clamp(1rem,2.2vw,2.1rem)' }}>{t}</h3>
                 <p className="mt-2 max-w-2xl font-light leading-relaxed opacity-60" style={{ fontSize: 'clamp(0.85rem,1.6vw,1.25rem)' }}>{d}</p>
@@ -156,7 +158,7 @@ const Mk = ({ h, tone, tag, children }: { h: string; tone: string; tag: string; 
   </div>
 )
 const Chip = ({ t, on }: { t: string; on?: boolean }) => <span className={`rounded-full border px-2 py-0.5 text-[9px] font-semibold sm:px-3 sm:py-1 sm:text-xs ${on ? 'border-ink bg-ink text-white' : 'border-current/30'}`}>{t}</span>
-const A = 'clamp(130px,16vw,230px)', B = 'clamp(160px,22vw,340px)', C = `calc(${A} + ${B} + 12px)`
+const A = 'clamp(112px,13vw,185px)', B = 'clamp(140px,17vw,255px)', C = `calc(${A} + ${B} + 12px)`
 const Name = ({ t, s }: { t: string; s?: string }) => <><b className="block text-sm font-semibold leading-tight sm:text-2xl">{t}</b>{s && <small className="block text-[10px] opacity-60 sm:text-sm">{s}</small>}</>
 const DashRow = ({ n, s, on }: { n: string; s: string; on?: boolean }) => <div className={`flex items-center justify-between rounded-xl px-2 py-1.5 text-[10px] sm:px-4 sm:py-2.5 sm:text-sm ${on ? 'bg-brand/15' : 'bg-ink/5'}`}><span className="font-semibold">{n}</span><span className="rounded-full bg-ink px-2 py-0.5 text-[9px] text-white sm:text-xs">{s}</span></div>
 
@@ -176,11 +178,11 @@ function StackCard({ i, p, d }: { i: number; p: MotionValue<number>; d: (typeof 
   const total = CARDS.length, target = 1 - (total - 1 - i) * 0.03
   const scale = useTransform(p, [i / total, 1], [1, target])
   return (
-    <div className="h-[85vh]">
-      <motion.div className="sticky rounded-[40px] border-2 border-bone bg-ink p-4 [--t:6rem] sm:rounded-[50px] sm:p-6 md:rounded-[60px] md:p-8 md:[--t:8rem]" style={{ top: `calc(var(--t) + ${i * 28}px)`, scale, transformOrigin: 'top center' }}>
+    <div className="min-h-[82svh] py-3">
+      <motion.div className="sticky rounded-[32px] border-2 border-bone bg-ink p-4 [--t:1.25rem] sm:rounded-[48px] sm:p-6 sm:[--t:2.5rem] lg:rounded-[56px] lg:p-8 lg:[--t:3.5rem]" style={{ top: `calc(var(--t) + ${i * 20}px)`, scale, transformOrigin: 'top center' }}>
         <div className="mb-4 flex flex-wrap items-center justify-between gap-3 sm:mb-6">
           <div className="flex items-center gap-4 sm:gap-8">
-            <span className="font-black leading-none text-bone" style={{ fontSize: 'clamp(3rem,10vw,140px)' }}>{String(i + 1).padStart(2, '0')}</span>
+            <span className="font-black tabular-nums leading-none text-bone" style={{ fontSize: 'clamp(2.5rem,8vw,110px)' }}>{String(i + 1).padStart(2, '0')}</span>
             <div><span className="acc text-sm sm:text-xl">{d.cat}</span><h3 className="font-medium uppercase leading-tight text-bone" style={{ fontSize: 'clamp(1rem,2.2vw,2.1rem)' }}>{d.name}</h3></div>
           </div>
           <GhostButton label="Build mine" />
@@ -277,12 +279,12 @@ export function Contact() {
     finally { setBusy(false) }
   }
   return (
-    <section id="contact" className={`relative z-20 -mt-10 bg-brand px-5 pb-24 pt-20 text-ink sm:-mt-12 sm:px-8 sm:pt-24 md:-mt-14 md:px-10 md:pt-32 ${RADIUS}`}>
-      <div className="mx-auto grid max-w-6xl gap-14 md:grid-cols-[1fr_1fr] md:gap-20">
+    <section id="contact" className={`relative z-20 -mt-10 bg-brand px-5 pb-24 pt-20 text-ink sm:-mt-12 sm:px-8 sm:pt-24 md:-mt-14 md:px-10 md:pt-28 ${RADIUS}`}>
+      <div className="mx-auto grid max-w-6xl gap-12 lg:grid-cols-[1.05fr_0.95fr] lg:items-start lg:gap-16 xl:gap-20">
         <div>
-          <FadeIn><h2 className="font-black uppercase leading-[0.95] tracking-tight" style={{ fontSize: 'clamp(2.4rem,6.4vw,5.5rem)' }}>Your next consultation could <span className="font-serif font-normal normal-case italic text-white">start with a video.</span></h2></FadeIn>
+          <FadeIn><h2 className="font-black uppercase leading-[0.95] tracking-tight" style={{ fontSize: 'clamp(2.2rem,4.8vw,4.4rem)' }}>Your next consultation could <span className="font-serif font-normal normal-case italic text-white">start with a video.</span></h2></FadeIn>
           <FadeIn delay={0.1}><p className="mt-6 max-w-md text-lg font-light">Give your audience a direct way to discover your practice and explore online consultations.</p>
-            <p className="mt-8 max-w-md text-sm font-medium">Not a content creator? ANISE also builds professional websites and appointment enquiry pathways for practising doctors, specialists and clinics.</p>
+            <p className="mt-6 max-w-md text-sm font-medium">Not a content creator? ANISE also builds professional websites and appointment enquiry pathways for practising doctors, specialists and clinics.</p>
             <ul className="mt-8 grid gap-3 text-base font-semibold">
               <li><a className="inline-flex items-center gap-3 border-b-2 border-ink pb-0.5" href={`https://wa.me/${cfg.whatsapp}`} target="_blank" rel="noopener noreferrer"><MessageCircle className="h-5 w-5" />WhatsApp {cfg.phoneDisplay}</a></li>
               <li><a className="inline-flex items-center gap-3 border-b-2 border-ink pb-0.5" href={`tel:+${cfg.whatsapp}`}><Phone className="h-5 w-5" />Call {cfg.phoneDisplay}</a></li>
@@ -290,18 +292,24 @@ export function Contact() {
             </ul>
             </FadeIn>
         </div>
-        <form onSubmit={submit} noValidate className="grid gap-6 sm:grid-cols-2">
+        <form onSubmit={submit} noValidate className="grid gap-5 self-start sm:grid-cols-2 sm:gap-6">
           <input name="company" tabIndex={-1} autoComplete="off" aria-hidden="true" className="hidden" />
           {FIELDS.map(([n, l, t, ac, full]) => (
             <label key={n} className={`flex flex-col gap-1 text-xs font-semibold uppercase tracking-wider ${full ? 'sm:col-span-2' : ''}`}>{l}
-              <input name={n} type={t} autoComplete={ac} placeholder={n === 'profile' ? '@yourhandle' : ''} aria-invalid={!!err[n]} className="border-0 border-b-2 border-ink bg-transparent py-3 text-base font-medium normal-case tracking-normal text-ink outline-none placeholder:text-ink/40 focus:border-white aria-[invalid=true]:border-white" />
+              <input name={n} type={t} autoComplete={ac} placeholder={n === 'profile' ? '@yourhandle' : ''} aria-invalid={!!err[n]} className="w-full border-0 border-b-2 border-ink bg-transparent py-3 text-base font-medium normal-case tracking-normal text-ink outline-none placeholder:text-ink/40 focus:border-white aria-[invalid=true]:border-white" />
               <span className="min-h-[18px] text-[11px] normal-case tracking-normal text-white" role="alert">{err[n] && <b className="rounded bg-ink px-2 py-0.5">{err[n]}</b>}</span>
             </label>
           ))}
           {msg && <p role="status" className={`rounded-xl px-4 py-3 text-sm font-medium sm:col-span-2 ${msg.ok ? 'bg-white text-ink' : 'bg-ink text-white'}`}>{msg.t}</p>}
-          <div className="flex flex-col gap-3 sm:col-span-2 sm:flex-row">
-            <button disabled={busy} className="inline-flex h-14 flex-1 items-center justify-center gap-2 rounded-full bg-ink px-8 text-sm font-semibold uppercase tracking-widest text-white transition-transform hover:-translate-y-0.5 disabled:opacity-60"><MessageCircle className="h-4 w-4" />{busy ? 'Opening…' : 'Continue on WhatsApp'}</button>
-            <a href={`tel:+${cfg.whatsapp}`} className="inline-flex h-14 items-center justify-center gap-2 rounded-full border-2 border-ink px-8 text-sm font-semibold uppercase tracking-widest transition-colors hover:bg-ink hover:text-white"><Phone className="h-4 w-4" />Call us</a>
+          <div className="flex flex-col gap-3 pt-1 sm:col-span-2 sm:flex-row sm:items-center">
+            <button disabled={busy} className="inline-flex h-14 w-full shrink-0 items-center justify-center gap-2 whitespace-nowrap rounded-full bg-ink px-6 text-sm font-semibold uppercase tracking-widest text-white transition-transform hover:-translate-y-0.5 disabled:opacity-60 sm:w-auto sm:flex-1 sm:px-7">
+              <MessageCircle className="h-4 w-4 shrink-0" />
+              <span>{busy ? 'Opening…' : cfg.whatsapp ? 'Continue on WhatsApp' : 'Send my details'}</span>
+            </button>
+            <a href={`tel:+${cfg.whatsapp}`} className="inline-flex h-14 w-full shrink-0 items-center justify-center gap-2 whitespace-nowrap rounded-full border-2 border-ink px-6 text-sm font-semibold uppercase tracking-widest transition-colors hover:bg-ink hover:text-white sm:w-auto sm:px-7">
+              <Phone className="h-4 w-4 shrink-0" />
+              <span>Call us</span>
+            </a>
           </div>
         </form>
       </div>
@@ -312,7 +320,7 @@ export function Contact() {
 export function Footer() {
   return (
     <footer className="bg-ink px-5 pb-10 pt-14 sm:px-8 md:px-10">
-      <div className="mx-auto flex max-w-6xl flex-wrap justify-between gap-10">
+      <div className="mx-auto flex max-w-6xl flex-col gap-10 md:flex-row md:items-start md:justify-between">
         <div className="max-w-xs"><div className="flex items-center gap-3"><img src="/logo-mark.png" alt="" className="h-9 w-auto" /><img src="/logo-text.png" alt="ANISE" className="h-4 w-auto" /></div>
           <p className="mt-4 font-light text-bone/60">Give your practice a presence that speaks for you.</p></div>
         <ul className="grid gap-2 text-sm font-medium">{NAV.map(([l, h]) => <li key={h}><a className="hover:text-brand" href={h}>{l}</a></li>)}</ul>
