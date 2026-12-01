@@ -1,0 +1,11 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html,body,#root{background:#0C0C0C}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{font-family:'Kanit',sans-serif;color:#E9E6DF;-webkit-font-smoothing:antialiased}
+.hero-heading{background:linear-gradient(180deg,#6d6a63 0%,#E9E3D6 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.acc{font-family:'Fraunces',Georgia,serif;font-style:italic;font-weight:400;text-transform:none;letter-spacing:-.02em;color:#FF4D00}
+:focus-visible{outline:2px solid #FF4D00;outline-offset:3px}
+@keyframes pulse-ring{0%{box-shadow:0 0 0 0 rgba(255,77,0,.55)}100%{box-shadow:0 0 0 16px rgba(255,77,0,0)}}
+.pulse{animation:pulse-ring 2s infinite}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
